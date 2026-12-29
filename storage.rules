@@ -1,0 +1,43 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Default deny
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isImage() {
+      return request.resource.contentType.matches('image/.*');
+    }
+
+    function isVideo() {
+      return request.resource.contentType.matches('video/.*');
+    }
+
+    // Profile avatars & cover images: owner write, signed-in read
+    match /users/{userId}/profile/{fileName} {
+      allow read: if isSignedIn();
+      allow write: if isOwner(userId) && isImage() && request.resource.size < 10 * 1024 * 1024;
+      allow delete: if isOwner(userId);
+    }
+
+    // Post videos & thumbnails: owner write/delete, signed-in read
+    // (Note: Video visibility gating is enforced in Firestore posts/{postId}.
+    // For strict private media URL protection, add a signed-URL Cloud Function or custom metadata check.)
+    match /users/{userId}/posts/{postId}/{fileName} {
+      allow read: if isSignedIn();
+      allow write: if isOwner(userId) &&
+        ((isVideo() && request.resource.size < 120 * 1024 * 1024) ||
+         (isImage() && request.resource.size < 15 * 1024 * 1024));
+      allow delete: if isOwner(userId);
+    }
+  }
+}

@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070709" />
+  <title>KINO for Android — Download the Short-Video App</title>
+  <meta
+    name="description"
+    content="Download KINO for Android. Browse public short videos instantly, record and edit clips in the Creator Studio, message friends, and build your profile."
+  />
+  <meta property="og:title" content="KINO for Android" />
+  <meta property="og:description" content="Create. Connect. Go Viral. Download KINO for Android." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow ambient-glow--cyan" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--coral" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="KINO home">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <!-- Cyan offset layer -->
+          <g transform="translate(-2.6, -1.6)" fill="#25F4EE">
+            <rect x="11" y="10" width="9.5" height="44" rx="4.75" />
+            <path d="M25 12.2 L55 32 L25 51.8 Z" />
+          </g>
+          <!-- Magenta-red offset layer -->
+          <g transform="translate(2.6, 1.6)" fill="#FE2C55">
+            <rect x="11" y="10" width="9.5" height="44" rx="4.75" />
+            <path d="M25 12.2 L55 32 L25 51.8 Z" />
+          </g>
+          <!-- Foreground layer -->
+          <g class="brand-mark-fg">
+            <rect x="11" y="10" width="9.5" height="44" rx="4.75" />
+            <path d="M25 12.2 L55 32 L25 51.8 Z" />
+          </g>
+        </svg>
+        <span class="brand-wordmark">KINO</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#showcase">Preview</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Switch color theme"
+          title="Switch light or dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-download-trigger>
+          Download
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span>Android App &middot; Version <span data-bind="versionName">1.0</span></span>
+          </div>
+
+          <h1 class="hero-title">
+            Create. Connect.<br />
+            <span class="gradient-text">Go Viral.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            KINO is a fast, pitch-black short-video social app for Android. Watch public clips
+            immediately without a startup login wall, then open Profile to sign in, shoot in the
+            Creator Studio, and share your world.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary btn-lg" data-download-trigger>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download APK</span>
+            </button>
+            <a href="#install" class="btn btn-outline btn-lg">
+              Install Guide
+            </a>
+          </div>
+
+          <div class="apk-meta" id="downloadStatusNote" role="status">
+            <span class="meta-pill">Android <span data-bind="minAndroid">7.0+</span></span>
+            <span class="meta-pill">API <span data-bind="minSdk">24</span>&ndash;<span data-bind="targetSdk">37</span></span>
+            <span class="meta-pill" id="apkSizePill" hidden><span data-bind="apkSizeLabel"></span></span>
+            <span class="meta-pill meta-pill--mono" data-bind="packageId">com.aistudio.kinosocial.vzqktm</span>
+          </div>
+        </div>
+
+        <!-- Interactive Phone Preview -->
+        <div class="hero-visual" id="showcase">
+          <div class="phone-frame" aria-label="Interactive KINO app preview">
+            <div class="phone-notch" aria-hidden="true"></div>
+
+            <!-- Screen: Feed -->
+            <div class="phone-screen is-active" data-screen="feed">
+              <div class="screen-feed">
+                <div class="feed-topbar">
+                  <span>Following</span>
+                  <span class="active-tab">For You</span>
+                  <span>Latest</span>
+                </div>
+                <div class="feed-canvas">
+                  <div class="feed-art"></div>
+                  <div class="feed-rail">
+                    <div class="rail-avatar">K</div>
+                    <div class="rail-item">
+                      <span class="rail-icon rail-icon--heart"></span>
+                      <small>Like</small>
+                    </div>
+                    <div class="rail-item">
+                      <span class="rail-icon rail-icon--comment"></span>
+                      <small>Reply</small>
+                    </div>
+                    <div class="rail-item">
+                      <span class="rail-icon rail-icon--save"></span>
+                      <small>Save</small>
+                    </div>
+                    <div class="rail-item">
+                      <span class="rail-icon rail-icon--share"></span>
+                      <small>Share</small>
+                    </div>
+                  </div>
+                  <div class="feed-caption">
+                    <strong>@creator</strong>
+                    <p>Shot directly inside KINO Studio with smooth vertical playback &amp; sounds.</p>
+                    <span class="sound-tag">&#9834; Original Audio</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Screen: Create Studio -->
+            <div class="phone-screen" data-screen="create">
+              <div class="screen-create">
+                <div class="create-topbar">
+                  <span>&#10005;</span>
+                  <span class="sound-pill">&#9834; Add sound</span>
+                  <span class="spacer"></span>
+                </div>
+                <div class="create-rail">
+                  <div><span class="tool-dot"></span><small>Flip</small></div>
+                  <div><span class="tool-dot"></span><small>Speed</small></div>
+                  <div><span class="tool-dot"></span><small>Filters</small></div>
+                  <div><span class="tool-dot"></span><small>Beautify</small></div>
+                  <div><span class="tool-dot"></span><small>Timer</small></div>
+                  <div><span class="tool-dot"></span><small>Flash</small></div>
+                </div>
+                <div class="create-bottom">
+                  <div class="duration-row">
+                    <span>3m</span>
+                    <span>60s</span>
+                    <span class="active-dur">15s</span>
+                  </div>
+                  <div class="shutter-row">
+                    <div class="side-action"><span class="mini-box"></span><small>Effects</small></div>
+                    <div class="shutter-outer"><div class="shutter-inner"></div></div>
+                    <div class="side-action"><span class="mini-box mini-box--upload"></span><small>Upload</small></div>
+                  </div>
+                  <div class="mode-row">
+                    <span class="active-mode">Camera</span>
+                    <span>Story</span>
+                    <span>Templates</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Screen: Profile -->
+            <div class="phone-screen" data-screen="profile">
+              <div class="screen-profile">
+                <div class="profile-topbar">
+                  <span>+</span>
+                  <strong>creator</strong>
+                  <span>&#9776;</span>
+                </div>
+                <div class="profile-avatar-lg"></div>
+                <div class="profile-handle">@creator <span class="verified-dot" aria-hidden="true">&#10003;</span></div>
+                <div class="profile-stats">
+                  <div><strong>Following</strong><span>Connections</span></div>
+                  <div><strong>Followers</strong><span>Community</span></div>
+                  <div><strong>Likes</strong><span>Total</span></div>
+                </div>
+                <div class="profile-btn-row">
+                  <span class="profile-edit-btn">Edit profile</span>
+                  <span class="profile-menu-btn">&#9662;</span>
+                </div>
+                <div class="profile-tabs">
+                  <span class="active">&#9638;</span>
+                  <span>&#128274;</span>
+                  <span>&#9873;</span>
+                  <span>&#9825;</span>
+                </div>
+                <div class="profile-grid">
+                  <div></div><div></div><div></div>
+                  <div></div><div></div><div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Screen: Inbox -->
+            <div class="phone-screen" data-screen="inbox">
+              <div class="screen-inbox">
+                <div class="inbox-topbar">
+                  <span class="spacer"></span>
+                  <strong>All activity &#9662;</strong>
+                  <span>&#10148;</span>
+                </div>
+                <div class="inbox-section-label">Today</div>
+                <div class="inbox-row">
+                  <span class="inbox-avatar"></span>
+                  <div class="inbox-text"><strong>New comment</strong><small>Replied to your clip</small></div>
+                  <span class="inbox-thumb"></span>
+                </div>
+                <div class="inbox-row">
+                  <span class="inbox-avatar inbox-avatar--cyan"></span>
+                  <div class="inbox-text"><strong>New follower</strong><small>Started following you</small></div>
+                  <span class="inbox-follow-btn">Follow</span>
+                </div>
+                <div class="inbox-section-label">This Week</div>
+                <div class="inbox-row">
+                  <span class="inbox-avatar"></span>
+                  <div class="inbox-text"><strong>Clip liked</strong><small>Liked your video</small></div>
+                  <span class="inbox-thumb"></span>
+                </div>
+                <div class="inbox-row">
+                  <span class="inbox-avatar inbox-avatar--coral"></span>
+                  <div class="inbox-text"><strong>Reposted</strong><small>Shared to their profile</small></div>
+                  <span class="inbox-follow-btn">Follow</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shared Bottom Nav -->
+            <div class="phone-bottomnav" aria-hidden="true">
+              <span data-nav="feed" class="active">Home</span>
+              <span data-nav="discover">Discover</span>
+              <span class="plus-pill"><i>+</i></span>
+              <span data-nav="inbox">Inbox</span>
+              <span data-nav="profile">Profile</span>
+            </div>
+          </div>
+
+          <div class="preview-switcher" role="tablist" aria-label="Switch app preview screen">
+            <button type="button" class="switcher-btn is-active" role="tab" aria-selected="true" data-preview-target="feed">Feed</button>
+            <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-preview-target="create">Create</button>
+            <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-preview-target="profile">Profile</button>
+            <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-preview-target="inbox">Inbox</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Everything inside KINO</span>
+          <h2>Built for fast watching and effortless creating.</h2>
+          <p>Native Kotlin and Jetpack Compose performance with real-time cloud sync and clean dark/light themes.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon feature-icon--coral">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <h3>Instant Vertical Feed</h3>
+            <p>Swipe through For You, Following, Friends, Trending, and Latest clips powered by Android Media3 ExoPlayer.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon--cyan">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"></path><rect width="14" height="12" x="2" y="6" rx="2" ry="2"></rect></svg>
+            </div>
+            <h3>Creator Studio &amp; Editor</h3>
+            <p>Record 15s, 60s, or 3m videos with flip, speed, filters, timer, and flash, or upload straight from the Android Photo Picker.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon--neutral">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            </div>
+            <h3>Browse First, Sign In Later</h3>
+            <p>Open KINO and watch public videos right away. Sign up or sign in from the Profile tab only when you want to post or interact.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon--coral">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </div>
+            <h3>TikTok-Style Profile Galleries</h3>
+            <p>Organize Posted, Reposted, Liked, and private Saved video collections in a sharp 3-column grid with full-screen swipe playback.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon--cyan">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <h3>Real-Time Inbox &amp; DMs</h3>
+            <p>Filter notifications by activity type, follow creators back in one tap, and chat in real-time direct messages.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon--neutral">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Modern Auth &amp; Privacy</h3>
+            <p>Email verification, password strength checks, optional phone verification, Google Sign-In, App Check, and per-tab privacy controls.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Install Guide -->
+    <section class="section section--tinted" id="install">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-card-copy">
+            <span class="section-kicker">Direct Android Release</span>
+            <h2>Get KINO on your phone.</h2>
+            <p>
+              Compatible with Android <span data-bind="minAndroid">7.0+</span> devices.
+              Package ID: <code data-bind="packageId">com.aistudio.kinosocial.vzqktm</code>.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-primary btn-lg" data-download-trigger>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download APK (v<span data-bind="versionName">1.0</span>)</span>
+              </button>
+              <a class="btn btn-outline btn-lg" id="playStoreBtn" href="#" hidden rel="noopener noreferrer">
+                Google Play
+              </a>
+              <button type="button" class="btn btn-outline btn-lg" id="copyPageLinkBtn">
+                Copy Page Link
+              </button>
+            </div>
+            <div class="checksum-row" id="checksumRow" hidden>
+              <span>SHA-256:</span>
+              <code id="checksumValue"></code>
+              <button type="button" class="link-btn" id="copyChecksumBtn">Copy</button>
+            </div>
+          </div>
+
+          <div class="release-specs">
+            <div class="spec-row"><span>Version</span><strong data-bind="versionName">1.0</strong></div>
+            <div class="spec-row"><span>Build</span><strong data-bind="versionCode">1</strong></div>
+            <div class="spec-row"><span>Requires</span><strong>Android <span data-bind="minAndroid">7.0+</span></strong></div>
+            <div class="spec-row"><span>Format</span><strong>Android APK</strong></div>
+            <div class="spec-row" id="releaseNotesRow"><span>Notes</span><strong data-bind="releaseNotes">Initial public Android build</strong></div>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Download the APK</h3>
+            <p>Tap <strong>Download APK</strong> above using Chrome or another Android browser to save the installer file to your phone.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Allow installation</h3>
+            <p>Open the downloaded file. If Android prompts you, enable <strong>Install unknown apps</strong> for your browser, then tap <strong>Install</strong>.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Start watching &amp; creating</h3>
+            <p>Launch KINO to explore public clips right away, then head to the <strong>Profile</strong> tab whenever you want to sign up or sign in and post.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section-head section-head--center">
+          <span class="section-kicker">FAQ</span>
+          <h2>Common questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do I need an account to watch videos?</summary>
+            <p>No. KINO opens directly into guest mode so you can browse public videos on Home and Discover immediately. You only need to tap Profile and sign up or sign in when you want to post, like, comment, follow creators, or send messages.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which Android devices can run KINO?</summary>
+            <p>KINO supports Android 7.0 (API 24) and newer, and adapts smoothly across phones, foldables, and tablets with Dark, Light, and System theme modes.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why does Android ask for permission when installing an APK?</summary>
+            <p>Apps downloaded directly outside the Google Play Store require a one-time toggle in Android Settings to allow your browser to install apps. Make sure you only install KINO from your official download link.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I attach my exported APK to this website?</summary>
+            <p>Export the APK from your Android project settings, upload it to an HTTPS host (such as GitHub Releases or Firebase Hosting), and paste that URL into <code>apkUrl</code> inside <code>website/script.js</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>KINO</strong>
+        <span>&copy; <span id="year">2026</span> KINO. Built for Android.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#install">Download</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:" id="supportEmailLink" hidden>Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shown only when KINO_CONFIG.apkUrl has not been configured yet -->
+  <dialog class="setup-dialog" id="setupDialog" aria-labelledby="setupDialogTitle">
+    <div class="dialog-header">
+      <h3 id="setupDialogTitle">Connect your KINO APK link</h3>
+      <button type="button" class="icon-btn" id="closeDialogBtn" aria-label="Close dialog">&times;</button>
+    </div>
+    <p class="dialog-body">
+      This download page is ready to go, and your APK link hasn't been attached yet. To make the
+      Download button serve your real Android installer:
+    </p>
+    <ol class="dialog-steps">
+      <li>Export the <strong>APK</strong> from <strong>AI Studio Settings &rarr; Export APK/AAB</strong>.</li>
+      <li>Upload that <code>.apk</code> file to an HTTPS host (for example, GitHub Releases or Firebase Hosting).</li>
+      <li>Paste the direct HTTPS download link into <code>apkUrl</code> inside <code>website/script.js</code> and redeploy this folder.</li>
+    </ol>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-primary" id="dialogOkBtn">Got it</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

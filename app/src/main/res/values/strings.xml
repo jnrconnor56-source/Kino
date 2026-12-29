@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">KINO</string>
+    <string name="app_tagline">CREATE. CONNECT. GO VIRAL.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_profile">Profile</string>
+    <string name="auth_google_button">Continue with Google</string>
+    <string name="auth_login_title">Welcome back</string>
+    <string name="auth_signup_title">Join KINO</string>
+    <string name="auth_login_tab">Log In</string>
+    <string name="auth_signup_tab">Sign Up</string>
+    <string name="auth_login_cta">Log In with Google</string>
+    <string name="auth_signup_cta">Sign Up with Google</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

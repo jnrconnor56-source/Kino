@@ -1,0 +1,6 @@
+{
+  "name": "KINO",
+  "description": "KINO – Create. Connect. Go Viral. A native Android short-video social media platform with camera recording, video editing, real-time Firestore feeds, direct messaging, creator analytics, and Gemini-powered AI features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
